@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 813 628" role="img" aria-label="SBS Digitals Technical Team Based in Surrey BC">
+  <rect width="813" height="628" fill="#0B111E"/>
+  <rect x="46" y="46" width="721" height="536" rx="24" fill="#141E33" stroke="#F2E8DA" stroke-opacity="0.32" stroke-width="2"/>
+  <circle cx="406" cy="238" r="88" fill="#3B2418" stroke="#F2E8DA" stroke-width="3"/>
+  <text x="406" y="255" text-anchor="middle" fill="#F2E8DA" font-family="sans-serif" font-size="56" font-weight="800">QU</text>
+  <text x="406" y="382" text-anchor="middle" fill="#F2E8DA" font-family="sans-serif" font-size="30" font-weight="800">Qasim Usman</text>
+  <text x="406" y="422" text-anchor="middle" fill="#E9DEC9" font-family="sans-serif" font-size="18" font-weight="700">Founder &amp; Technical Director · Surrey, BC</text>
+  <rect x="156" y="466" width="500" height="56" rx="28" fill="#F2E8DA"/>
+  <text x="406" y="500" text-anchor="middle" fill="#0B111E" font-family="sans-serif" font-size="16" font-weight="800">Technical SEO · Full-Stack WordPress · Core Web Vitals</text>
+</svg>

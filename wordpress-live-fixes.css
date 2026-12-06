@@ -1,0 +1,162 @@
+/* ==========================================================================
+   SBS Digitals — Live WordPress Drop-In Theme & Layout Patch
+   Paste into: WordPress Admin -> Appearance -> Customize -> Additional CSS
+   Palette Harmonized With Official SBS Logo:
+     #F2E8DA  Warm Cream (Editorial Canvas & Light Ink on Dark)
+     #3B2418  Deep Espresso (Headings, Body Ink & Warm Sections)
+     #0B111E  Logo Midnight Navy (Logo Match, Primary Buttons, Hover & Footer)
+   Google / AdSense / LLM Safe: Zero changes to URLs, schema, copy, or backend.
+   ========================================================================== */
+
+:root {
+  --sbs-espresso: #3B2418;
+  --sbs-espresso-deep: #2B1A11;
+  --sbs-cream: #F2E8DA;
+  --sbs-cream-light: #FAF5EE;
+  --sbs-navy: #0B111E;
+  --sbs-navy-pale: #E5EBF3;
+}
+
+/* 1. Warm Cream Editorial Base & Eliminate White Inner Margins */
+html,
+body,
+#page,
+.site,
+.site-content,
+.ast-plain-container.ast-no-sidebar #primary {
+  background-color: var(--sbs-cream) !important;
+  color: var(--sbs-espresso);
+}
+
+/* 2. Remove Toronto menu link safely via WordPress Menu or fallback CSS */
+.main-header-menu a[href*="/toronto"],
+#ast-mobile-header a[href*="/toronto"] {
+  display: none !important;
+}
+
+/* 3. Floating Header Aesthetic & Seamless Official Logo Integration */
+.ast-desktop-header-content,
+.main-header-bar,
+.ast-primary-header-bar,
+#ast-desktop-header .main-header-menu,
+#ast-desktop-header .ast-builder-menu-1 {
+  background-color: rgba(250, 245, 238, 0.96) !important;
+  border-bottom: 1px solid rgba(59, 36, 24, 0.14) !important;
+}
+
+/* Match logo container pill directly to logo's native #0B111E background */
+.site-logo-img,
+.custom-logo-link {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--sbs-navy) !important;
+  border-radius: 14px;
+  padding: 5px 10px;
+}
+
+.site-logo-img img,
+.custom-logo-link img {
+  border-radius: 8px;
+}
+
+.main-header-menu .menu-link {
+  color: var(--sbs-espresso) !important;
+}
+
+.main-header-menu .menu-item:hover > .menu-link {
+  background-color: var(--sbs-navy-pale) !important;
+  color: var(--sbs-navy) !important;
+  border-radius: 999px;
+}
+
+.main-header-menu .current-menu-item > .menu-link {
+  background-color: var(--sbs-navy) !important;
+  color: var(--sbs-cream) !important;
+  border-radius: 999px;
+}
+
+/* Primary Buttons in Logo's Dark Navy #0B111E */
+.ast-button,
+.button,
+.elementor-button,
+a.elementor-button,
+button[type="submit"],
+.wp-block-button__link {
+  background-color: var(--sbs-navy) !important;
+  color: var(--sbs-cream) !important;
+  border-color: var(--sbs-navy) !important;
+  border-radius: 999px !important;
+}
+
+.ast-button:hover,
+.button:hover,
+.elementor-button:hover,
+a.elementor-button:hover,
+button[type="submit"]:hover {
+  background-color: var(--sbs-espresso) !important;
+  color: var(--sbs-cream) !important;
+}
+
+/* 4. Fix Mobile Astra Drawer Readability (Never white-on-white) */
+#ast-mobile-header .ast-mobile-header-content,
+.ast-mobile-popup-drawer .ast-mobile-popup-inner,
+.ast-header-break-point .main-navigation ul {
+  background-color: var(--sbs-cream-light) !important;
+  border-top: 1px solid rgba(59, 36, 24, 0.14) !important;
+}
+
+#ast-mobile-header .menu-link,
+.ast-header-break-point .main-navigation ul .menu-item .menu-link,
+.ast-header-break-point .main-navigation .sub-menu .menu-link {
+  color: var(--sbs-espresso) !important;
+}
+
+#ast-mobile-header .current-menu-item > .menu-link {
+  background-color: var(--sbs-navy) !important;
+  color: var(--sbs-cream) !important;
+  border-radius: 10px;
+}
+
+.ast-header-break-point .ast-menu-toggle {
+  color: var(--sbs-navy) !important;
+  background-color: var(--sbs-navy-pale) !important;
+}
+
+/* 5. Prevent Sticky Header Breadcrumb Clipping & Mobile Footer Overlap */
+.elementor-page .site-content > .ast-container,
+main#main {
+  padding-top: 24px;
+}
+
+@media (max-width: 768px) {
+  footer.site-footer,
+  .site-below-footer-wrap {
+    padding-bottom: 84px !important;
+  }
+
+  #ast-scroll-top {
+    right: 16px !important;
+    bottom: 16px !important;
+    background-color: var(--sbs-navy) !important;
+    color: var(--sbs-cream) !important;
+    border: 1.5px solid var(--sbs-cream) !important;
+    z-index: 950 !important;
+  }
+}
+
+/* 6. Midnight Navy Footer Matching Official SBS Logo */
+.site-footer,
+.site-below-footer-wrap,
+.site-primary-footer-wrap {
+  background-color: var(--sbs-navy) !important;
+  color: var(--sbs-cream) !important;
+}
+
+.site-footer a {
+  color: var(--sbs-cream) !important;
+}
+
+.site-footer a:hover {
+  color: var(--sbs-cream-light) !important;
+  text-decoration: underline !important;
+}
